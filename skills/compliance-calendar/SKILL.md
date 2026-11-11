@@ -7,6 +7,8 @@ description: Drafts or checks a 12-month HR compliance calendar for an employer 
 
 Produces the year's compliance deadlines in date order: pay rate changes, filings, reports, renewals, training and reviews, each with an owner, a lead time and the date to start. Or checks a calendar someone already keeps for wrong dates, missing items and deadlines nobody owns. The team sees each deadline weeks before it lands.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "Give me every HR and payroll deadline for 2027, UK and US."
@@ -23,7 +25,7 @@ Ask once for anything missing. Defaults in brackets.
 
 1. **Essential: where your staff work**: UK (England, Scotland and Wales; say if Northern Ireland), US (federal plus the states where you have employees), or both. [no default; ask]
 2. **Essential:** the 12 months to cover. [the 12 months starting next month]
-3. Sites, headcount and groups, so the calendar holds only what applies: for example gender pay gap reporting at 250 or more UK employees, EEO-1 at 100 or more US employees, OSHA posting at each US establishment that keeps injury records. [from an attached register or threshold check; otherwise ask in step 2]
+3. Sites, headcount and groups, so the calendar holds only what applies: for example gender pay gap reporting at 250 or more UK employees, EEO-1 at 100 or more US employees (while it stands: the EEOC proposed rescinding it in July 2026; check), OSHA posting at each US establishment that keeps injury records. [from an attached register or threshold check; otherwise ask in step 2]
 4. Your own dates: leave year, financial year, benefit plan year, pay dates, insurance and licence renewals, pension re-enrolment date, ICO fee renewal, training cycles, policy review dates. [leave year and plan year run January to December; other dates shown as placeholders]
 5. Owners and lead times. [owners by role, marked proposed; six weeks for filings and reports, four weeks for pay rate changes, eight weeks for training renewals, two weeks for posters and notices]
 6. An existing calendar to check. [none]
@@ -80,7 +82,7 @@ One line per item. Split an item into two rows when two owners share it.
 
 - Every date matches the rules file or the user's records and names its source; any date that differs is flagged with the correct one.
 - Every pay rate change that applies to the sites, states and cities in scope is on the calendar with a review item before it, and no future rate is invented or carried forward from this year.
-- Every filing, report and posting the sites and headcount switch on is present, such as the gender pay gap report at 250 or more UK employees, EEO-1 at 100 or more US employees and the OSHA 300A at each US establishment that keeps injury records.
+- Every filing, report and posting the sites and headcount switch on is present, such as the gender pay gap report at 250 or more UK employees, EEO-1 at 100 or more US employees (while it stands) and the OSHA 300A at each US establishment that keeps injury records.
 - Every item has one owner by role, a lead time of at least [two] weeks and a start-by date that matches.
 - Changes without a fixed date sit only on the Watch list.
 - Every item falls inside the 12 months chosen, in date order.

@@ -7,6 +7,8 @@ description: Drafts or checks a working hours review for UK or US staff, role by
 
 Checks each role's hours, breaks and overtime against the rules that apply, with the sums shown, and lists what has to change. Or checks a review someone has already done. The HR manager gets a role-by-role record of where the organisation stands on working time and overtime.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "We've moved the factory to 12-hour shifts. Can you check the rota against the Working Time Regulations?"
@@ -27,7 +29,7 @@ Ask once for anything missing. Defaults in brackets.
 4. Any agreement that changes the rules: a UK collective or workforce agreement on the reference period, night period or breaks; a California alternative workweek schedule adopted by secret-ballot election. [none]
 5. Night work risk assessments (UK), and any minors on the payroll (both). [none]
 
-Never ask for names, dates of birth or anything from a night worker's health assessment; "under 18" or "18 or over" is enough. If the user pastes names, switch to role or employee number and say so.
+Never ask for names, dates of birth or anything from a night worker's health assessment; "under 18" or "18 or over" is enough. If the user pastes names, switch to role or made-up reference and say so.
 
 ## Steps
 

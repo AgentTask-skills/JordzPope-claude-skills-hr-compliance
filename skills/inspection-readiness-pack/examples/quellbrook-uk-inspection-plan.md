@@ -8,7 +8,7 @@ Covers: the Leicester factory (about 330 people on 4-on-4-off day and night shif
 
 ## Why now
 
-At this month's regional food manufacturers' forum, two other Leicester manufacturers said they'd had unannounced illegal working visits this year, and one has had a Fair Work Agency letter about holiday pay for irregular-hours staff. Our Q3 audit found three factory files without a right to work copy, which HR is putting right with counsel's advice.
+At this month's regional food manufacturers' forum, two other Leicester manufacturers said they'd had unannounced illegal working visits this year, and one has had an HMRC minimum wage visit about unpaid changing time. Our Q3 audit found three factory files without a right to work copy, which HR is putting right with counsel's advice.
 
 ## Who does what
 
@@ -48,7 +48,7 @@ All hand-overs are checked by outside counsel first.
 | Notice | What we do | Window | Who decides |
 | --- | --- | --- | --- |
 | Home Office referral notice or civil penalty notice | Review with outside counsel; object if there are grounds | Object within 28 days of the date given on the notice | Group Head of People, with counsel |
-| Fair Work Agency notice of underpayment | Review with outside counsel; pay arrears to workers; pay within 14 days to halve the penalty if we accept it | 14 days for the reduced penalty | Finance Director, with counsel |
+| HMRC notice of underpayment (minimum wage) | Review with outside counsel; pay arrears to workers; pay within 14 days to halve the penalty if we accept it | 14 days for the reduced penalty | Finance Director, with counsel |
 | HSE improvement notice | Fix the breach by the date in the notice, or appeal | Appeal to an employment tribunal within 28 days of the notice | Factory manager, with counsel |
 | HSE prohibition notice | Stop the activity at once | Appeal within the same window; the notice stays in force | Factory manager, with counsel |
 

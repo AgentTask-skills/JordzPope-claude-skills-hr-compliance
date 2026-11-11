@@ -7,6 +7,8 @@ description: Drafts or checks a mandatory training matrix showing who must be tr
 
 Produces the matrix that shows, for every role at every site, the training the law or the role's risks require, the legal basis, how often it's repeated, when new starters must have it, and the gaps in current records. Or checks a matrix and its records. It gives HR, L&D and site managers one list to work from and one place to see what's overdue.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "Build us a mandatory training matrix for the factory and head office."
@@ -28,7 +30,7 @@ Ask once for anything missing. Defaults in brackets.
 5. Your own choices above the law: refresher cycles, extra courses, your certification or customer standard. [the legal minimum or the regulator's guidance, with your choices labelled]
 6. Who owns training and where records are kept. [HR owns the matrix and records; site managers own health and safety training]
 
-Never ask for names or health information, such as why someone can't do manual handling. Work with roles, counts and employee numbers.
+Never ask for names or health information, such as why someone can't do manual handling. Work with roles, counts and made-up references.
 
 ## Steps
 
@@ -85,7 +87,7 @@ One part per country when staff work in both, UK first, each in its own spelling
 ## Guardrails
 
 - The one rule for this pack: Claude drafts and checks the paperwork against the rules. A person confirms the law and makes every call about an employee. This matrix sets out the training the rules require. A person confirms the law for each site and decides who may do a task, including whether someone whose training has lapsed stops that task until it's renewed.
-- Personal data: keep records by role, count or employee number. Training records are personal data, covered by UK GDPR and the Data Protection Act 2018 for UK staff and by state privacy laws such as the CCPA for California employees. Follow your organisation's AI policy, and never paste passports, visas, National Insurance or Social Security numbers, medical information or bank details.
+- Personal data: keep records by role, count or made-up reference. Training records are personal data, covered by UK GDPR and the Data Protection Act 2018 for UK staff and by state privacy laws such as the CCPA for California employees. Follow your organisation's AI policy, and never paste passports, visas, National Insurance or Social Security numbers, medical information or bank details.
 - Fairness: offer the same training on the same terms to everyone in a role: part-time, night-shift, agency and remote staff, and people back from leave. Adjust how training is delivered for disabled staff (Equality Act 2010 in the UK; the ADA in the US), and give it in a language and format people understand. Never use training data to infer anything about protected characteristics (Title VII in the US).
 - Law: UK sources are the HSE (the Health and Safety at Work etc. Act 1974, the Management of Health and Safety at Work Regulations 1999 and L117 for lift trucks), the Food Standards Agency, the EHRC, the ICO and legislation.gov.uk; Northern Ireland has HSENI. US sources are OSHA, the DOL Wage and Hour Division for training time, and each state's civil rights agency or department of labor for harassment training. Check the current version. This is a draft and never legal advice; take advice from employment counsel, or your health and safety adviser, on anything contentious.
 - No invented facts: headcounts, hazards, completion dates and providers come from the user or stay as placeholders, and every cycle that's your own choice is labelled.

@@ -7,6 +7,8 @@ description: Drafts or checks a leave entitlement check for UK or US staff, work
 
 Checks what each type of worker gets in holiday or PTO, sick leave and family leave against the law, and lists every gap with its fix. Or drafts the entitlement table from a policy or a description of current practice. It shows, worker type by worker type and state by state, where a leave policy has fallen behind the law.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "Can you check our holiday policy covers bank and zero-hours staff properly?"

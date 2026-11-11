@@ -32,7 +32,8 @@ Federal process first, then current changes, then the states this file covers: C
 - **EEOC records:** keep personnel records one year (from termination for involuntary terminations), longer once a charge is filed. FLSA payroll records: three years. Source: EEOC; DOL.
 - **Federal minimum wage:** $7.25, unchanged; many states and cities set more. Source: DOL Wage and Hour Division.
 - **Headcount thresholds:** Title VII and the ADA at 15 employees, ADEA at 20, FMLA and the ACA employer mandate at 50, EEO-1 and WARN at 100. Source: EEOC; DOL; IRS.
-- **Federal contractors:** Executive Order 11246 affirmative action duties were revoked in January 2025; Section 503 and VEVRAA duties continue (check). Source: DOL OFCCP.
+- **EEO-1:** the EEOC proposed rescinding the EEO-1 and related reports in July 2026. Status: Proposed. The 2025 collection hadn't opened by November 2026; until a final rule, brief it as a live duty (check eeoc.gov). Source: EEOC; Federal Register.
+- **Federal contractors:** Executive Order 11246 affirmative action duties were revoked in January 2025, which also ended the 50-employee EEO-1 threshold for contractors (check OFCCP); Section 503 and VEVRAA duties continue (check). Source: DOL OFCCP.
 
 ## State changes to know (check each with the state)
 

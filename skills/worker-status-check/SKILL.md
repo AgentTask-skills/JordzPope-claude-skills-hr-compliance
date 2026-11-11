@@ -7,6 +7,8 @@ description: Tests one engagement against the employment status rules and record
 
 Produces a status record for one engagement: how the work is really done, each legal test applied to those facts, a recommendation for each test, and a decision block for the person who decides. Or checks a status decision someone else has written. It puts the reasoning on paper before HMRC, a tribunal, the Department of Labor or a state agency asks for it.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "We've had an IT contractor through their own limited company for three years. Are they inside IR35?"

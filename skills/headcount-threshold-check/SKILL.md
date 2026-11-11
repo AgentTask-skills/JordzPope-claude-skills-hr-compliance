@@ -7,6 +7,8 @@ description: Drafts or checks a headcount threshold check for an employer in the
 
 Shows which employment duties your headcount has already switched on, which thresholds are close and what each one would trigger, counted the way each law counts. Or checks a threshold analysis someone has already done. It answers "what changes as we grow?" before a new hire, site or state switches a duty on without anyone noticing.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "We're about to go past 250 employees in the UK. What changes?"

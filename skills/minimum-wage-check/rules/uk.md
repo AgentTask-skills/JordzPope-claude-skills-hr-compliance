@@ -50,7 +50,7 @@ The rates from 1 April 2025, for spotting a rise that wasn't applied: £12.21 (2
 
 ## Enforcement
 
-- From 7 April 2026 the Fair Work Agency enforces the national minimum wage, taking over from HMRC. It also enforces holiday pay, Statutory Sick Pay and record-keeping. (GOV.UK, Employment Rights Act 2025)
+- The Fair Work Agency became responsible for minimum wage enforcement when it was set up on 7 April 2026, but HMRC officers still do the enforcement work on its behalf until the full transfer planned for April 2027, so notices may still come from HMRC. (GOV.UK, Fair Work Agency enforcement statement and delivery plan 2026 to 2027; check)
 - Arrears are repaid at the current rate when it's higher than the rate in force at the time. (National Minimum Wage Act 1998, section 17; check)
 - Penalties: up to 200% of the arrears, capped at £20,000 per worker, and employers can be publicly named. (GOV.UK; check)
 - Workers can also claim at an employment tribunal (unlawful deduction from wages) or in the civil courts. (Acas; GOV.UK)

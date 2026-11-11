@@ -48,7 +48,7 @@ Employment law in this file covers England, Scotland and Wales; Northern Ireland
 ## Rights from day one (Employment Rights Act 2025)
 
 - From 6 April 2026: Statutory Sick Pay from the first day of sickness with no lower earnings limit, and day-one paternity and unpaid parental leave. Explain how to report absence at induction. Source: GOV.UK.
-- From October 2026: the duty to take all reasonable steps to prevent sexual harassment. Cover the policy and how to report at induction. Source: GOV.UK; EHRC.
+- From 30 October 2026: the duty to take all reasonable steps to prevent sexual harassment. Cover the policy and how to report at induction. Source: GOV.UK; EHRC.
 
 ## Agency workers
 
@@ -56,4 +56,4 @@ Employment law in this file covers England, Scotland and Wales; Northern Ireland
 
 ## Records
 
-- National Minimum Wage records: six years. Working time records: two years. The Fair Work Agency enforces record-keeping from 7 April 2026. Source: GOV.UK (check the periods).
+- National Minimum Wage records: six years. Working time records: two years. Holiday and holiday pay records: six years, since 6 April 2026. HMRC enforces minimum wage records on behalf of the Fair Work Agency until the transfer planned for April 2027. Source: GOV.UK; Acas (check the periods).

@@ -14,8 +14,8 @@ Employment status (for employment rights) and tax status (for PAYE and National 
 ## What status changes (Employment Rights Act 2025 and pay rules)
 
 - From 6 April 2026: Statutory Sick Pay from the first day of sickness with no lower earnings limit, and paternity leave and unpaid parental leave from day one. Source: GOV.UK.
-- From 7 April 2026: the Fair Work Agency enforces minimum wage, holiday pay, SSP and record-keeping. Source: GOV.UK.
-- From January 2027: the unfair dismissal qualifying period for employees falls to six months. Source: GOV.UK.
+- From 7 April 2026: the Fair Work Agency was set up on 7 April 2026. HMRC officers still enforce the minimum wage on its behalf until the full transfer planned for April 2027, and its holiday pay enforcement is expected to begin in 2027; check when SSP enforcement starts. Source: GOV.UK, Fair Work Agency enforcement statement and delivery plan 2026 to 2027.
+- From 1 January 2027: the unfair dismissal qualifying period for employees falls to six months, where the effective date of termination is on or after that date (SI 2026/559). Source: GOV.UK; legislation.gov.uk.
 - National Living Wage from 1 April 2026: £12.71 (21 and over), £10.85 (18 to 20), £8.00 (16 to 17, and apprentices). Source: GOV.UK.
 - The government has said it will consult on a simpler framework of employment status. Check GOV.UK for any change. (check)
 
@@ -36,9 +36,9 @@ Employment status (for employment rights) and tax status (for PAYE and National 
 ## Agencies and umbrella companies
 
 - Agency Workers Regulations 2010: access to the hirer's facilities and job vacancies from day one; equal basic pay and conditions after 12 weeks in the same role with the same hirer. Source: GOV.UK; Acas (check).
-- From 6 April 2026, the agency (or the end client, where there's no agency) is responsible for PAYE when a worker is engaged through an umbrella company. Source: HMRC (check).
+- From 6 April 2026, where a worker is engaged through an umbrella company, HMRC can recover PAYE income tax and National Insurance the umbrella fails to pay from the agency that supplies the worker, jointly and severally (or from the end client where there's no agency). The umbrella still runs the payroll. Source: HMRC Employment Status Manual, ESM2420; Income Tax (Earnings and Pensions) Act 2003, Part 2, Chapter 11 (check).
 
 ## Records
 
 - Keep the facts relied on, the tests applied, any CEST record and SDS, who decided and when. Review when the work changes and at least yearly. Source: HMRC guidance on reasonable care (check).
-- HMRC can recover unpaid tax and National Insurance with interest and penalties, and the Fair Work Agency can act on unpaid holiday pay and minimum wage. Source: HMRC; GOV.UK (check).
+- HMRC can recover unpaid tax and National Insurance with interest and penalties, HMRC also enforces minimum wage arrears on behalf of the Fair Work Agency, whose own holiday pay enforcement is expected from 2027. Source: HMRC; GOV.UK (check).

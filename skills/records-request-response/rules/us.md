@@ -31,7 +31,7 @@ Current to November 2026. Laws and figures change: check the live source before 
 
 ## Illinois
 
-- **Personnel Record Review Act:** employers with 5 or more employees must let current employees, and former employees for a period after they leave (check), inspect personnel documents used to decide on their hiring, promotion, transfer, pay, discharge or discipline, and get a copy (a reasonable copying fee is allowed). Respond within 7 working days of the request; if you can't, you may take up to 7 more working days, telling the employee. Requests can be limited to about twice a year. Excluded: letters of reference, some test documents, staff planning materials, information about other people, and some investigation records. 820 ILCS 40; Illinois Department of Labor. Check.
+- **Personnel Record Review Act:** employers with 5 or more employees must let current employees, and former employees for a period after they leave (check), inspect personnel documents used to decide on their hiring, promotion, transfer, pay, discharge or discipline, and get a copy (a reasonable copying fee is allowed). Respond within 7 working days of the request; if you can't, you may take up to 7 more working days, telling the employee. Requests can be limited to about twice a year. Amendments from January 1, 2025 (Public Act 103-0727) require the request in writing (email counts), widen the records covered and require the employer to say which categories it doesn't keep: check the current text. Excluded: letters of reference, some test documents, staff planning materials, information about other people, and some investigation records. 820 ILCS 40; Illinois Department of Labor. Check.
 
 ## Other states
 

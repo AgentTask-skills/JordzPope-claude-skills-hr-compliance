@@ -7,6 +7,8 @@ description: Drafts or checks the response when an employee, former employee or 
 
 Produces everything HR needs to answer an employee who asks for their file or their data: which law applies, the deadline as a date, a search plan, a log of what was disclosed, redacted or withheld and why, and the reply letter. Or checks a response someone has already prepared. It gets a complete answer out on time, which is most of what regulators look at.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "A former team leader has sent a subject access request. When's it due and what do we search?"
@@ -22,7 +24,7 @@ Wrong tool for disclosure in tribunal or court proceedings, which runs on the co
 Ask once for anything missing. Defaults in brackets.
 
 1. **Essential: where your staff work**: UK (England, Scotland and Wales; say if Northern Ireland), US (federal plus the states where you have employees), or both. For one request, the country, and in the US the state, where the person works or worked. [no default; ask]
-2. **Essential:** what the person asked for, in their words if possible, how it arrived, and the date it first reached anyone in the organisation. Show the person as an employee number or a letter. [received today]
+2. **Essential:** what the person asked for, in their words if possible, how it arrived, and the date it first reached anyone in the organisation. Show the person as a made-up reference or a letter. [received today]
 3. Who they are: current employee, former employee, job applicant or contractor. [current employee]
 4. Anything that affects the clock: identity genuinely in doubt, a clarification asked for (and when), an extension already given. [none]
 5. Where their data may be held. [HR system, payroll, personnel file, email, chat, shared drives, managers' notes, occupational health records held by the organisation, CCTV]
@@ -39,8 +41,8 @@ Never ask for the person's name, their ID documents or why they want their recor
 4. Name the request and every right it falls under. UK: any request by a person for their own data is a subject access request, whatever words they use, whoever in the organisation received it, and whether written or spoken; "a copy of my file" is a subject access request. A worker asking for their minimum wage records has a separate, shorter right. US: work out from the person's work state which rules apply: a state personnel file law, a payroll records law, the CCPA (California, if the business meets a threshold), OSHA records access. One email can trigger several rights, each with its own clock. Where no law gives a right, as in most states, say so and apply the organisation's policy the same way to everyone.
 5. Work out each deadline as a date, showing the workings: the day the request first reached anyone in the organisation, the rule, the end date, and any move for a weekend or bank holiday (UK). Make the earliest deadline the target for everything asked for. Pause or extend only where the rules file allows it, with the reason and the date the person was told; workload and staff absence never count.
 6. Draft the acknowledgement: what you understood they asked for, the deadline, any identity step, and a contact. Send it within the time the rules file sets (CCPA: 10 business days) or promptly. Never ask why they want the records, and never make the response wait for a form, a meeting or a reason.
-7. Decide on identity proportionately. A current employee writing from their work account needs no further check. For a former employee, match details against what you already hold (employee number, dates of employment). Ask for an ID document only where real doubt remains, and never a copy of a passport by default.
-8. Write the search plan: each place data may be held, the search terms (employee number, name and initials, nicknames used at work, email address), the date range, who searches (by role) and the date each search is due, at least a week before the deadline. Include email, chat and managers' own notes unless the user gives a reason to leave one out, and record that reason.
+7. Decide on identity proportionately. A current employee writing from their work account needs no further check. For a former employee, match details against what you already hold (made-up reference, dates of employment). Ask for an ID document only where real doubt remains, and never a copy of a passport by default.
+8. Write the search plan: each place data may be held, the search terms (made-up reference, name and initials, nicknames used at work, email address), the date range, who searches (by role) and the date each search is due, at least a week before the deadline. Include email, chat and managers' own notes unless the user gives a reason to leave one out, and record that reason.
 9. Review every item found and record a decision in the redaction and exemption log: disclose; redact a third party's details, with the reason; or withhold under a named exemption or exclusion from the rules file, with the reason. Use these judgements:
    - The person's own data, including opinions about them in reviews, notes and emails, is disclosed.
    - Colleagues named only in their work role (who sent an email, who chaired a meeting) are usually reasonable to leave in; record the decision.
@@ -60,7 +62,7 @@ Never ask for the person's name, their ID documents or why they want their recor
 
 | Field | Entry |
 | --- | --- |
-| Person | [employee number or letter]; [current or former employee, applicant]; works in [country, state] |
+| Person | [made-up reference or letter]; [current or former employee, applicant]; works in [country, state] |
 | Received | [date] by [role or inbox], [how: email, letter, in person] |
 | Rights that apply | [each right, with its source] |
 | Deadlines | [date for each right]; workings: [received date + rule = date, any weekend or holiday move] |
@@ -98,7 +100,7 @@ Never ask for the person's name, their ID documents or why they want their recor
 ## Guardrails
 
 - The one rule for this pack: Claude drafts and checks the paperwork against the rules. A person confirms the law and makes every call about an employee. Claude works out the deadlines, drafts the log and the letter and suggests redactions; a person reviews every document, decides every redaction and exemption, and signs the reply.
-- Personal data: the request and the records are the person's personal data under UK GDPR and the Data Protection Act 2018, or under the CCPA for California employees. Describe items by type and use an employee number; never paste the records or the person's name. Never paste passports, visas, National Insurance or Social Security numbers, medical information or bank details, and follow your organisation's AI policy.
+- Personal data: the request and the records are the person's personal data under UK GDPR and the Data Protection Act 2018, or under the CCPA for California employees. Describe items by type and use a made-up reference; never paste the records or the person's name. Never paste passports, visas, National Insurance or Social Security numbers, medical information or bank details, and follow your organisation's AI policy.
 - Fairness: handle every request the same way, whoever asks. A person in a grievance, a claim or a dispute with their manager gets the same search, timetable and redaction standard as anyone else, and making a request must never count against them. UK: Equality Act 2010, including victimisation. US: Title VII, including retaliation.
 - Law: UK sources are the ICO's right of access guidance, UK GDPR and the Data Protection Act 2018 on legislation.gov.uk, and GOV.UK; US sources are the California Labor Commissioner, the California Privacy Protection Agency, the Illinois Department of Labor, OSHA, the EEOC and the labor department of the state where the person works. Check the current version of each. This is a draft response, never legal advice. Take advice from employment counsel on anything contentious, such as withholding a document or a request from someone in a dispute, and at once if a claim, charge or inspection is live.
 - No invented facts: dates, systems, items found and decisions come from the user or stay as placeholders.

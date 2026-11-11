@@ -36,7 +36,7 @@ Source: ICO guidance on the right to be informed (UK GDPR Articles 13 and 14).
 
 - **Access (subject access):** usually free; reply within one month. Source: UK GDPR and the Data Protection Act 2018, ICO. The month can be extended by up to two further months for complex or numerous requests. Check: ICO.
 - **Correction, deletion, restriction, objection, data portability and rights about decisions made solely by automated means.** Check: ICO.
-- **Complaints:** people can complain to the ICO. Under the Data (Use and Access) Act 2025, organisations must also have a way to take data protection complaints and acknowledge them within 30 days. Check: ICO for the start date.
+- **Complaints:** people can complain to the ICO. Since 19 June 2026, under the Data (Use and Access) Act 2025, organisations must also have a way to take data protection complaints and acknowledge them within 30 days (Data Protection Act 2018, section 164A). Check: ICO.
 
 ## Monitoring and biometrics
 
@@ -53,6 +53,7 @@ UK GDPR sets no periods: keep information no longer than needed and say how long
 - PAYE payroll records: at least three years from the end of the tax year they relate to. Check: HMRC.
 - Working time records for the 48-hour limit and night work: two years. Check: GOV.UK.
 - National Minimum Wage records: six years. Check: GOV.UK.
+- Holiday and holiday pay records: six years, since 6 April 2026. Check: Acas.
 - Accident and RIDDOR records: at least three years. Check: HSE.
 
 ## Transfers outside the UK

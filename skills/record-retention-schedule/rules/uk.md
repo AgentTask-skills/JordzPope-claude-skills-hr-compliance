@@ -20,7 +20,7 @@ England, Scotland and Wales unless stated. UK GDPR and the Data Protection Act 2
 | National minimum wage records: enough to show each worker was paid at least the minimum, which means hours worked as well as pay | 6 years (raised from 3 years in 2021) | End of the pay reference period after the one the record covers | National Minimum Wage Regulations 2015, regulation 59; GOV.UK "National Minimum Wage and National Living Wage: employer record keeping". Check the period on GOV.UK. |
 | Working time records: the 48-hour average, night work limits, night workers' health assessments | 2 years | Date the record was made | Working Time Regulations 1998, regulation 9 (legislation.gov.uk). Check the period. |
 | Who has opted out of the 48-hour average | An up-to-date record | While the opt-out runs | Working Time Regulations 1998, regulation 4. Check. |
-| Holiday and holiday pay records | The Employment Rights Act 2025 adds a duty to keep adequate holiday records, for six years | Check | Employment Rights Act 2025; GOV.UK. Check whether this duty has started and the period. |
+| Holiday and holiday pay records: enough to show holiday entitlement and holiday pay were given | 6 years (duty in force since 6 April 2026) | Check on legislation.gov.uk (reported as the date each record is made) | Employment Rights Act 2025, amending the Working Time Regulations 1998; Acas, "Employment Rights Act 2025". Check. |
 | Pension auto-enrolment records | 6 years; opt-out notices 4 years | Check | The Pensions Regulator. Check. |
 | RIDDOR records of reportable injuries, diseases and dangerous occurrences | 3 years | Date the record was made | RIDDOR 2013, regulation 12; HSE. Check. |
 | Accident book entries | 3 years | Date of the entry | Social Security (Claims and Payments) Regulations 1979; HSE. Check. |
@@ -34,7 +34,7 @@ Where two rules cover the same record, keep it for the longer period. Factory cl
 
 | Claim | Time limit | Source |
 | --- | --- | --- |
-| Most employment tribunal claims (discrimination, unfair dismissal, unlawful deductions) | Six months from October 2026, up from three months less one day; Acas early conciliation can extend it | Employment Rights Act 2025; GOV.UK; Acas. Check the date it applies from. |
+| Most employment tribunal claims (discrimination, unfair dismissal, unlawful deductions) | Six months where the act complained of (or the dismissal date) is on or after 1 October 2026; three months less one day for earlier acts. Acas early conciliation can extend it | Employment Rights Act 2025, section 152; SI 2026/954, regulation 4; Acas. Check. |
 | Breach of contract and equal pay claims in the civil courts | 6 years in England and Wales; 5 years in Scotland | Limitation Act 1980; Prescription and Limitation (Scotland) Act 1973 (legislation.gov.uk). Check. |
 | Personal injury | 3 years from the injury, or from when the person knew of it | Limitation Act 1980; Scottish equivalent. Check. |
 | Minimum wage arrears | Enforcement can look back six years | GOV.UK. Check. |
@@ -54,5 +54,5 @@ Where two rules cover the same record, keep it for the longer period. Factory cl
 ## What a failure costs
 
 - Right to work: civil penalty up to £45,000 per worker for a first breach and £60,000 for a repeat, since 13 February 2024. A compliant check gives a statutory excuse, which you can only prove with the copies. Source: Home Office.
-- Minimum wage, holiday pay, SSP and their records: enforced by the Fair Work Agency from 7 April 2026. Source: GOV.UK.
+- Minimum wage and its records: enforced by HMRC on behalf of the Fair Work Agency (set up 7 April 2026) until the transfer planned for April 2027; Fair Work Agency holiday pay enforcement expected from 2027. Source: GOV.UK, Fair Work Agency delivery plan 2026 to 2027. Check.
 - Data protection: ICO reprimands, enforcement notices and fines up to £17.5 million or 4% of worldwide turnover. Source: ICO.

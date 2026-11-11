@@ -15,7 +15,7 @@ Covers England, Scotland and Wales. Immigration rules and the National Minimum W
 ## Pay
 
 - **National Living Wage and National Minimum Wage from 1 April 2026:** £12.71 an hour at 21 and over, £10.85 at 18 to 20, £8.00 at 16 to 17 and for apprentices (the apprentice rate covers those under 19 or in the first year of their apprenticeship: check). Rates change each 1 April. Source: GOV.UK.
-- **Fair Work Agency:** since 7 April 2026 it enforces minimum wage, holiday pay, SSP and record-keeping. Source: GOV.UK.
+- **Fair Work Agency:** the Fair Work Agency was set up on 7 April 2026. HMRC officers still enforce the minimum wage on its behalf until the full transfer planned for April 2027, and its holiday pay enforcement is expected to begin in 2027; check when SSP enforcement starts. Source: GOV.UK, Fair Work Agency enforcement statement and delivery plan 2026 to 2027.
 - **Payslips:** an itemised payslip for every worker, showing hours where pay varies with time worked (check). Source: GOV.UK.
 - **PAYE:** report pay to HMRC on or before each payday through Real Time Information. Source: HMRC.
 - **Equal pay:** equal pay for equal work between men and women. Source: Equality Act 2010, legislation.gov.uk; EHRC.
@@ -25,7 +25,7 @@ Covers England, Scotland and Wales. Immigration rules and the National Minimum W
 ## Working time and holiday
 
 - **Working Time Regulations 1998:** average 48-hour week over 17 weeks unless the worker opts out in writing; 11 hours' rest a day; 24 hours' rest a week; a 20-minute break when working more than six hours; night workers average no more than 8 hours in 24 and are offered a free health assessment before starting nights and regularly after; stricter limits for under-18s (check). Keep records that show the limits are met. Source: GOV.UK, HSE, legislation.gov.uk.
-- **Holiday:** 5.6 weeks' paid holiday a year (28 days for a five-day week). Irregular-hours and part-year workers accrue at 12.07% of hours worked in each pay period, for leave years starting on or after 1 April 2024; rolled-up holiday pay is allowed for them only and must be shown separately on the payslip. Source: GOV.UK.
+- **Holiday:** 5.6 weeks' paid holiday a year (28 days for a five-day week). Irregular-hours and part-year workers accrue at 12.07% of hours worked in each pay period, for leave years starting on or after 1 April 2024; rolled-up holiday pay is allowed for them only and must be shown separately on the payslip. Since 6 April 2026, keep records adequate to show holiday and holiday pay were given, for six years. Source: GOV.UK; Acas (Employment Rights Act 2025).
 
 ## Sick pay and family leave
 
@@ -37,8 +37,8 @@ Covers England, Scotland and Wales. Immigration rules and the National Minimum W
 ## Equality and harassment
 
 - **Equality Act 2010:** no discrimination, harassment or victimisation because of any of the nine protected characteristics; reasonable adjustments for disabled staff. Source: EHRC, legislation.gov.uk.
-- **Sexual harassment:** a duty to take reasonable steps to prevent it since 26 October 2024 (check); from October 2026, all reasonable steps, with protection from harassment by third parties such as customers, visitors and contractors. Source: EHRC guidance, GOV.UK.
-- **Equality action plans:** expected to become mandatory for employers with 250 or more employees in 2027. Not yet law; date not set. Source: GOV.UK.
+- **Sexual harassment:** a duty to take reasonable steps to prevent it since 26 October 2024 (check); from 30 October 2026, all reasonable steps, with protection from harassment by third parties such as customers, visitors and contractors (SI 2026/1065). Source: EHRC guidance, GOV.UK.
+- **Equality action plans:** expected to become mandatory for employers with 250 or more employees in 2027. Not yet law; voluntary since 6 April 2026, and Acas currently expects the duty from April 2027 for private and voluntary sector employers (check). Source: GOV.UK; Acas.
 
 ## Health and safety
 
@@ -57,7 +57,7 @@ Covers England, Scotland and Wales. Immigration rules and the National Minimum W
 
 ## Consultation, unions and redundancy
 
-- **Collective redundancy:** proposing 20 or more redundancies at one establishment within 90 days means consulting representatives at least 30 days before the first dismissal (45 days for 100 or more) and notifying the Insolvency Service on form HR1 (check for changes under the Employment Rights Act 2025). Source: GOV.UK, Acas.
+- **Collective redundancy:** proposing 20 or more redundancies at one establishment within 90 days means consulting representatives at least 30 days before the first dismissal (45 days for 100 or more) and notifying the Insolvency Service on form HR1 (check for changes under the Employment Rights Act 2025). The maximum protective award for failing to consult doubled from 90 to 180 days' pay from 6 April 2026. Source: GOV.UK, Acas.
 - **Information and consultation:** with 50 or more employees, a valid request from at least 2% of employees (minimum 15) starts the duty to agree arrangements (check). Source: Information and Consultation of Employees Regulations 2004, legislation.gov.uk.
 - **Statutory union recognition:** a union can apply to the Central Arbitration Committee where 21 or more workers are employed (check). Source: GOV.UK.
 - **TUPE:** inform and consult representatives before a business transfer or service provision change (check). Source: Acas, GOV.UK.
@@ -65,7 +65,7 @@ Covers England, Scotland and Wales. Immigration rules and the National Minimum W
 ## Ending employment
 
 - **Fair procedure:** follow the Acas Code of Practice on disciplinary and grievance procedures; a tribunal can adjust an award by up to 25% for an unreasonable failure to follow it (check). Source: Acas.
-- **Unfair dismissal:** the qualifying period is two years now and six months from January 2027 (check the commencement date). Tribunal claim time limits rise from three months to six months from October 2026. Source: GOV.UK.
+- **Unfair dismissal:** the qualifying period is two years now and six months where the effective date of termination is on or after 1 January 2027, when the cap on the compensatory award also goes (SI 2026/559). Tribunal claim time limits are six months, up from three months less one day, where the relevant date (usually the act complained of, or the effective date of termination for a dismissal) is on or after 1 October 2026; earlier acts keep the old limit (SI 2026/954). Source: GOV.UK; Acas; legislation.gov.uk.
 - **Notice and redundancy pay:** statutory notice of one week after one month's service, then one week per complete year up to 12 weeks (check). Statutory redundancy pay after two years' service, with a weekly pay cap that changes each April (check). Source: GOV.UK.
 
 ## Records
@@ -73,4 +73,5 @@ Covers England, Scotland and Wales. Immigration rules and the National Minimum W
 - Payroll and PAYE records: three years from the end of the tax year they relate to (check). Source: HMRC.
 - Minimum wage records: six years (check). Source: GOV.UK.
 - Working time records: two years (check). Source: GOV.UK.
+- Holiday and holiday pay records: six years, since 6 April 2026 (check). Source: Acas.
 - Right to work check records: for the employment and two years after it ends (check). Source: Home Office.

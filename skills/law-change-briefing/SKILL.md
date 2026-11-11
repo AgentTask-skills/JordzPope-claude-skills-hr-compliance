@@ -7,6 +7,8 @@ description: Drafts or checks a briefing on one employment law change in the UK 
 
 Turns one employment law change into a briefing the organisation can act on: what changes, whether it's law yet and from when, who it affects here, what HR must do by when and who does it, what managers need to know, and where it comes from. Or checks a briefing someone has already written. It gets the work started before the change lands and keeps a proposal from being treated as law.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "Brief the leadership team on the six-month unfair dismissal change."

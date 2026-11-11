@@ -18,7 +18,7 @@ No federal law requires private employers to give paid vacation, paid holidays o
 | Place | Minimum | Source |
 | --- | --- | --- |
 | California | at least 40 hours or 5 days a year; accrue 1 hour per 30 hours worked or front-load; uses include caring for family members and safe time; some cities set more | Healthy Workplaces, Healthy Families Act; California Labor Commissioner |
-| New York State | 56 hours a year for employers with 100 or more employees (40 hours for 5 to 99); 1 hour per 30 hours worked; uses include family members and safe time; employee count includes staff outside New York (check) | New York Labor Law section 196-b; New York State Department of Labor |
+| New York State | 56 hours a year for employers with 100 or more employees (40 hours paid for 5 to 99; 40 hours for 1 to 4, unpaid unless net income is over $1 million); 1 hour per 30 hours worked; uses include family members and safe time; employee count includes staff outside New York (check) | New York Labor Law section 196-b; New York State Department of Labor |
 | New York State, prenatal | 20 hours of paid prenatal leave a year, on top of sick leave, since January 1, 2025 (check) | New York State Department of Labor |
 | New York City | the same hours as the state law, with extra notice and record rules | NYC Earned Safe and Sick Time Act; NYC Department of Consumer and Worker Protection |
 | Illinois | 1 hour per 40 hours worked, up to at least 40 hours a year, for any reason; doesn't apply where a local ordinance covers the employee | Paid Leave for All Workers Act; Illinois Department of Labor |

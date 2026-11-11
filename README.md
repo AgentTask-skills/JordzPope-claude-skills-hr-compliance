@@ -108,7 +108,7 @@ Every skill comes with two sample inputs from Quellbrook Foods, a 700-person foo
 ## Using these with employee data
 
 - Check your organisation's AI policy before you add anything about a real person.
-- Work with roles, employee numbers and anonymised pay data. Never paste passports, visas, National Insurance or Social Security numbers, medical information or bank details.
+- Work with roles, made-up labels (A, B, C) and anonymised pay data. Never paste real names, employee or payroll numbers, passports, visas, National Insurance or Social Security numbers, dates of birth, medical information or bank details. Every skill stops and asks you to remove them if they turn up.
 - The skills audit records and processes. They never decide anyone's immigration status, employment status or pay; a person does, with advice where it's needed.
 - Every skill drafts. You read and correct the draft before it reaches an employee, a manager or a regulator.
 - None of this is legal advice. Take advice from employment counsel on anything contentious, and straight away if an inspection or a claim is live.

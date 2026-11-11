@@ -12,7 +12,7 @@ Use this to name the rule each finding breaks and to judge its impact. Federal r
 
 - Rule: a Form I-9 for every employee; Section 1 by the first day of work; Section 2 within three business days of the first day; reverification before temporary work authorization expires; kept for 3 years after hire or 1 year after employment ends, whichever is later. Source: USCIS, Handbook for Employers (M-274).
 - Breach: $288 to $2,861 per paperwork violation (2025 figures), and more for knowing violations. A Notice of Inspection gives at least three business days to produce the forms. Source: ICE. Check.
-- Put-right: correct errors on the existing form, or complete a late section with the current date and attach a signed, dated explanation. Never backdate. Don't reverify only some employees or ask some for more documents (8 U.S.C. 1324b; Department of Justice Immigrant and Employee Rights Section). Source: USCIS. Check with counsel.
+- Put-right: correct errors on the existing form, or complete a late section with the current date and attach a signed, dated explanation. Never backdate. Correcting fixes the record but doesn't cancel a fine for a substantive violation, and ICE's Form I-9 inspection fact sheet (updated 2026) treats many missing Section 1 and Section 2 entries as substantive. Source: ICE, Form I-9 Inspection fact sheet. Don't reverify only some employees or ask some for more documents (8 U.S.C. 1324b; Department of Justice Immigrant and Employee Rights Section). Source: USCIS. Check with counsel.
 
 ## Wage and hour
 
@@ -26,7 +26,7 @@ Use this to name the rule each finding breaks and to judge its impact. Federal r
 
 - Title VII, the ADA, the ADEA and the Equal Pay Act; EEOC. Keep personnel records for one year (from termination for involuntary terminations), and longer once a charge is filed (29 CFR 1602.14).
 - Harassment prevention training: California, Connecticut, Delaware, Illinois, Maine and New York require private employers to train some or all staff, with different thresholds and frequencies. New York and Illinois require training every year (New York Labor Law 201-g; Illinois Human Rights Act, 775 ILCS 5/2-109). Check each state's rule.
-- EEO-1 Component 1 report each year at 100 or more employees. Source: EEOC. Check.
+- EEO-1 Component 1 report each year at 100 or more employees. The EEOC proposed rescinding the EEO-1 in July 2026; that isn't final, and the 2025 data collection hadn't opened by November 2026, so the duty stands until a final rule says otherwise. Source: EEOC (eeoc.gov, EEO data collections page; Federal Register, July 2026 proposed rule). Check.
 - Breach: back pay, compensatory and punitive damages (capped under Title VII by employer size, up to $300,000 for more than 500 employees), and attorney's fees. Source: EEOC. Check.
 
 ## Leave

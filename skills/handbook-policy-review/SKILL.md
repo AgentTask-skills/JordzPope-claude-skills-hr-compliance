@@ -7,6 +7,8 @@ description: Checks an employee handbook or a set of HR policies against current
 
 Produces a review of a staff handbook or a set of policies: which policies the law requires for your sites and headcount and whether you have them, what's out of date, which rules are unlawful or risky, where policies contradict each other and where practice has drifted from the page, in priority order with proposed wording. With no handbook, it drafts the list of policies you need. It turns the yearly handbook review into one sitting and a short list of fixes.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "Can you check our staff handbook against the Employment Rights Act changes?"

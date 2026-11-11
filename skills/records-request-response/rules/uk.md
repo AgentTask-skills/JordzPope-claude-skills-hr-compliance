@@ -16,7 +16,7 @@ UK GDPR and the Data Protection Act 2018 apply across the UK, including Northern
   - Received 3 March: due 3 April. Received 31 August: due 30 September.
 - The clock starts when anyone in the organisation receives the request, which may be before HR sees it.
 - **Extension:** up to two further months where the request is complex or the person has made a number of requests. Tell them within the first month, with the reasons. Workload, staff absence and the volume of a single ordinary request are not reasons. UK GDPR Article 12(3); ICO. Check.
-- **Pausing the clock:** where you have reasonable doubts about identity, the clock starts when you receive what you need. Where you hold a large amount of their data and genuinely need to know what they want, you can ask them to clarify, and the clock pauses until they reply. The Data (Use and Access) Act 2025 puts this and the "reasonable and proportionate search" standard into law: check the ICO's current guidance.
+- **Pausing the clock:** where you have reasonable doubts about identity, the clock starts when you receive what you need. Where you hold a large amount of their data and genuinely need to know what they want, you can ask them to clarify, and the clock pauses until they reply. The Data (Use and Access) Act 2025 put this and the "reasonable and proportionate search" standard into law, reported as in force from 5 February 2026: check the date and the ICO's current guidance.
 - **Fee:** none in most cases. A reasonable fee is allowed only for manifestly unfounded or excessive requests, or for further copies. Source: ICO.
 
 ## Identity
@@ -57,4 +57,4 @@ Data Protection Act 2018, Schedules 2 and 3; ICO. Check each before you rely on 
 ## If it goes wrong
 
 - The person can complain to the ICO, which can issue reprimands, enforcement notices and fines up to £17.5 million or 4% of worldwide turnover, or go to court for an order and compensation. Source: ICO.
-- SARs often come before or during a tribunal claim. Time limits for most tribunal claims extend from three months to six months from October 2026. Employment Rights Act 2025; GOV.UK. Check.
+- SARs often come before or during a tribunal claim. Time limits for most tribunal claims are six months where the act complained of is on or after 1 October 2026, and three months less one day for earlier acts. Employment Rights Act 2025; SI 2026/954; Acas. Check.

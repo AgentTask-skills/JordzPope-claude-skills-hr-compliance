@@ -18,7 +18,7 @@ Employment law in this file covers England, Scotland and Wales. Northern Ireland
 - **Also by day one,** in the statement or another document the person can easily get to: sick pay and sickness procedures, and other paid leave such as family leave. Source: GOV.UK (check).
 - **Within two months:** pension arrangements, collective agreements, non-compulsory training, and disciplinary and grievance rules. Source: GOV.UK (check).
 - **Changes:** written notice of a change within one month of it. Source: GOV.UK (check).
-- **Trade union statement:** the Employment Rights Act 2025 adds a duty to tell workers of their right to join a trade union, expected from October 2026. Check GOV.UK for the start date and what it requires. (check)
+- **Trade union statement:** the Employment Rights Act 2025 adds a duty to tell workers of their right to join a trade union. It isn't in force at November 2026; Acas currently expects it from 1 January 2027. Check Acas and GOV.UK for the start date and what it requires. (check)
 - If a tribunal claim succeeds and the statement was missing or wrong, the tribunal can add two or four weeks' pay. Source: GOV.UK; Acas (check).
 
 ## Pay
@@ -51,8 +51,8 @@ Employment law in this file covers England, Scotland and Wales. Northern Ireland
 ## Notice, probation and dismissal
 
 - **Statutory minimum notice from the employer:** one week after one month's service, then one week for each complete year from two years, up to 12 weeks. From the employee: one week. A contract can give more, never less (Employment Rights Act 1996, section 86). Source: GOV.UK (check).
-- **Unfair dismissal qualifying period:** two years, falling to six months from January 2027 (Employment Rights Act 2025). Discrimination protection and the automatically unfair reasons apply from day one, so a probation clause can't say the person has no protection. Source: GOV.UK; Acas.
-- **From October 2026:** the duty to take all reasonable steps to prevent sexual harassment, and tribunal time limits of six months. Source: GOV.UK; EHRC.
+- **Unfair dismissal qualifying period:** two years, falling to six months where the effective date of termination is on or after 1 January 2027 (Employment Rights Act 2025; SI 2026/559). Discrimination protection and the automatically unfair reasons apply from day one, so a probation clause can't say the person has no protection. Source: GOV.UK; Acas.
+- **Since October 2026:** tribunal time limits of six months for acts on or after 1 October 2026 (SI 2026/954), and the duty to take all reasonable steps to prevent sexual harassment, including by third parties, from 30 October 2026 (SI 2026/1065). Source: GOV.UK; Acas; EHRC.
 - Any term that tries to take away a statutory right is void (Employment Rights Act 1996, section 203). Source: legislation.gov.uk (check).
 
 ## Restrictive covenants

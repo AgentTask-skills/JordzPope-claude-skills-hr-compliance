@@ -19,13 +19,13 @@ Covers England, Scotland and Wales. Northern Ireland differs on several points, 
 | --- | --- | --- |
 | First employee | Written statement of particulars on day one; right to work checks (civil penalty up to £45,000 per worker, £60,000 for a repeat breach); National Living Wage of £12.71 at 21 and over from 1 April 2026 (£10.85 at 18 to 20, £8.00 at 16 to 17 and apprentices); 5.6 weeks' holiday (12.07% accrual for irregular-hours and part-year workers); SSP from day one since 6 April 2026, rate [check the current SSP rate on GOV.UK]; automatic enrolment; employers' liability insurance (some exemptions, check); Equality Act 2010; UK GDPR and the ICO fee unless exempt | GOV.UK, Home Office, HMRC, The Pensions Regulator, HSE, ICO |
 | 5 employees | Write down the health and safety policy and the significant findings of risk assessments | HSE |
-| 20 proposed redundancies at one establishment within 90 days | Collective consultation at least 30 days before the first dismissal; form HR1 to the Insolvency Service (check for changes under the Employment Rights Act 2025) | GOV.UK |
+| 20 proposed redundancies at one establishment within 90 days | Collective consultation at least 30 days before the first dismissal; form HR1 to the Insolvency Service; the maximum protective award for failing to consult doubled to 180 days' pay from 6 April 2026 (check for further changes under the Employment Rights Act 2025) | GOV.UK |
 | 100 proposed redundancies at one establishment within 90 days | Consultation at least 45 days before the first dismissal | GOV.UK |
 | 21 workers | A union can apply to the Central Arbitration Committee for statutory recognition (check) | GOV.UK |
 | 50 employees | A valid request from at least 2% of employees (minimum 15) starts the duty to agree information and consultation arrangements (check) | legislation.gov.uk |
 | 50 employees | One of three size tests for off-payroll working (IR35): a small client, which leaves the status decision to the contractor, meets two of the tests, one being 50 or fewer employees (check the turnover and balance sheet figures) | HMRC |
 | 250 employees | Gender pay gap reporting: snapshot 5 April for private and voluntary sector employers (31 March for most public bodies); publish within 12 months on the GOV.UK service and your own website, with a written statement signed by a senior person (check) | GOV.UK |
-| 250 employees | Equality action plans: expected to become mandatory in 2027 under the Employment Rights Act 2025. Not yet law; date not set | GOV.UK |
+| 250 employees | Equality action plans: expected to become mandatory in 2027 under the Employment Rights Act 2025. Not yet law; Acas currently expects April 2027 for private and voluntary sector employers (check) | GOV.UK; Acas |
 
 ## Set by something other than headcount
 
@@ -38,5 +38,5 @@ Covers England, Scotland and Wales. Northern Ireland differs on several points, 
 
 These count length of service, not headcount, and sit outside this check. Mention them only when the user asks.
 
-- Unfair dismissal qualifying period: two years now, six months from January 2027 (check the commencement date). Source: GOV.UK.
+- Unfair dismissal qualifying period: two years now, six months where the effective date of termination is on or after 1 January 2027 (SI 2026/559). Source: GOV.UK; legislation.gov.uk.
 - Paternity leave and unpaid parental leave: day-one rights since 6 April 2026. Source: GOV.UK.

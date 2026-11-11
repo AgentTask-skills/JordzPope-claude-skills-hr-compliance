@@ -12,6 +12,7 @@ These rules cover England, Scotland and Wales. Northern Ireland has its own holi
 - **Irregular-hours and part-year workers:** for leave years starting on or after 1 April 2024, holiday accrues at 12.07% of the hours worked in each pay period. (Working Time Regulations 1998, reg 15B; GOV.UK "Holiday pay and entitlement reforms")
 - **Rolled-up holiday pay:** allowed only for irregular-hours and part-year workers, for leave years from 1 April 2024: 12.07% of pay for the period, paid with it, shown as a separate line on the payslip. Everyone else is paid when they take the holiday. (Reg 16A; GOV.UK; check)
 - 12.07% is 5.6 weeks ÷ the 46.4 weeks a year a worker is at work. The older 10.77% figure (5.6 ÷ 52) is wrong for these workers. (GOV.UK)
+- **Records:** since 6 April 2026, keep records adequate to show that holiday entitlement and holiday pay were given, for six years. (Employment Rights Act 2025; Acas; check the detail on legislation.gov.uk)
 
 ## Holiday pay
 
@@ -34,7 +35,7 @@ These rules cover England, Scotland and Wales. Northern Ireland has its own holi
 - **From 6 April 2026:** SSP is payable from the first day of sickness, with no waiting days, and to every employee, with no lower earnings limit. (Employment Rights Act 2025; GOV.UK "Statutory Sick Pay")
 - **Rate:** the lower of [check the current SSP rate on GOV.UK] and 80% of the employee's average weekly earnings. (GOV.UK; check)
 - Up to 28 weeks. Employees self-certify for the first 7 days, then give a fit note. (GOV.UK)
-- The Fair Work Agency enforces SSP and holiday pay from 7 April 2026. (GOV.UK)
+- The Fair Work Agency was set up on 7 April 2026. Its holiday pay enforcement is expected to begin in 2027; check when SSP enforcement starts. (GOV.UK, Fair Work Agency delivery plan 2026 to 2027; check)
 
 ## Family leave
 

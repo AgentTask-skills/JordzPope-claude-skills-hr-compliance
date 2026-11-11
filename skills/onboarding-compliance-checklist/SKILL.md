@@ -7,6 +7,8 @@ description: Drafts or checks the compliance checklist for a new starter's first
 
 Produces the checklist for a new starter's first week at one site: every check, form, notice and record the law requires, with an owner, a deadline and the rule behind each, plus the items that start in week one and fall due later. Or checks a checklist someone already uses. It stops the late right to work check, the missing written statement or the late Form I-9 before it happens.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "We're hiring 30 operatives for the night shift. What has to happen before and in their first week?"

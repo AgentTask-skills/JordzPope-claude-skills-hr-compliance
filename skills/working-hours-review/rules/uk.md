@@ -42,6 +42,6 @@ These are the Working Time Regulations 1998, which cover England, Scotland and W
 ## Records and enforcement
 
 - Keep records that show the 48-hour limit and night work limits are being met, and keep them for 2 years. Since 1 January 2024 employers don't have to record every worker's daily hours if they can show compliance another way. (Reg 9; GOV.UK; check)
-- HSE and local authorities enforce the weekly and night limits. Workers can take rest, break and holiday complaints to an employment tribunal. The Fair Work Agency, from 7 April 2026, enforces holiday pay, the minimum wage, SSP and record-keeping. (GOV.UK; check which body enforces each rule now)
+- HSE and local authorities enforce the weekly and night limits. Workers can take rest, break and holiday complaints to an employment tribunal. The Fair Work Agency was set up on 7 April 2026: HMRC enforces the minimum wage on its behalf until the transfer planned for April 2027, and its holiday pay enforcement is expected to begin in 2027. (GOV.UK, Fair Work Agency delivery plan 2026 to 2027; check which body enforces each rule now)
 - There's no UK legal right to overtime pay; it's for the contract. Extra hours still count for the minimum wage. (GOV.UK; see the Minimum Wage Check)
 - Coming: the Employment Rights Act 2025 brings rights to guaranteed hours and reasonable notice of shifts, expected in 2027. (GOV.UK; check the date)

@@ -7,6 +7,8 @@ description: Drafts or checks an HR compliance obligations register for an emplo
 
 Produces the register an HR team runs compliance from: every employment rule that applies to the organisation, set out by country, site and headcount, each with the rule in one line, who it covers, the evidence that proves it, one owner and a review date. Or checks a register someone already keeps for missing obligations, blank owners and rules that have since changed. It gives the team one list to plan audits, calendars and briefings from.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "We've just hired our first people in Texas. What employment laws now apply to us?"

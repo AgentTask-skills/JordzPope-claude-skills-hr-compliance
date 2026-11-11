@@ -41,7 +41,7 @@ Source: Equality Act 2010 (Gender Pay Gap Information) Regulations 2017, regs 8 
 
 ## Equality action plans
 
-- The Employment Rights Act 2025 requires employers with 250 or more employees to produce and publish equality action plans, covering the gender pay gap and support for employees going through the menopause. Government guidance was published in 2026; the duty is expected to become mandatory in 2027. (Employment Rights Act 2025; GOV.UK; check the start date and what a plan must contain)
+- The Employment Rights Act 2025 will require employers with 250 or more employees to produce and publish equality action plans, covering the gender pay gap and support for employees going through the menopause. Plans have been voluntary since 6 April 2026, with government guidance; the duty is not yet in force, and Acas currently expects it from April 2027 for private and voluntary sector employers and March 2027 for public authorities. (Employment Rights Act 2025; GOV.UK; Acas; check the start date and what a plan must contain)
 - Each action should have an owner, a date and a measure, so progress can be reported.
 
 ## Equal pay

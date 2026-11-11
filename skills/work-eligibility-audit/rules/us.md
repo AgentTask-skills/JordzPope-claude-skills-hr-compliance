@@ -15,6 +15,7 @@ Federal law sets the Form I-9 rules for every US employer. Some states add rules
 
 - Paperwork violations: **$288 to $2,861 per form** (2025 figures, for penalties assessed after January 2, 2025). Source: ICE; Federal Register.
 - Knowingly hiring or continuing to employ an unauthorized worker, and document abuse, carry separate penalties. Source: ICE; DOJ IER (check).
+- Substantive or technical: ICE's Form I-9 inspection fact sheet (updated 2026) lists late Sections 1 and 2 and many missing entries (such as incomplete List A, B or C details, or a missing first day of employment) as substantive violations that can be fined without a chance to correct. Only technical or procedural failures get at least 10 business days to correct after an inspection. Source: ICE, Form I-9 Inspection fact sheet (check the current version).
 
 ## Deadlines
 
@@ -61,4 +62,5 @@ Federal law sets the Form I-9 rules for every US employer. Some states add rules
 - **Late or missing Section 2:** complete it now with today's date and attach a note. **Missing form:** have the employee complete a new form now, dated today. Source: USCIS M-274 (check).
 - **Extra documents recorded, or a reverification the rules forbid:** line through the unnecessary entry or Supplement B, initial and date it, and attach a note. Source: USCIS; ICE and IER audit guidance (check).
 - **Form destroyed too early:** it can't be recreated for a former employee. Record what happened in a signed, dated note and fix the destruction rule. Source: USCIS (check).
+- Correcting a form fixes the record but doesn't erase liability for a substantive violation already made; it does show good faith. Run the audit with counsel so findings aren't left open. Source: ICE fact sheet; check with immigration counsel.
 - Ask an employee for new documents only when a correction needs them, and take advice before any step that affects someone's job. Source: DOJ IER (check).

@@ -6,14 +6,14 @@ Federal law doesn't require private employers to calculate or publish a pay gap.
 
 ## Federal reporting
 
-- **EEO-1 Component 1:** private employers with 100 or more employees file workforce demographic data (sex and race or ethnicity by job category) each year, in the window the EEOC sets. Some federal contractors file at a lower count. (EEOC; check this year's window and rules)
+- **EEO-1 Component 1:** private employers with 100 or more employees file workforce demographic data (sex and race or ethnicity by job category) each year, in the window the EEOC sets. The lower federal contractor threshold rested on Executive Order 11246, revoked in January 2025. The EEOC proposed rescinding the EEO-1 in July 2026; that isn't final, and the 2025 collection hadn't opened by November 2026. (EEOC, eeoc.gov EEO data collections page; check this year's window and rules)
 - EEO-1 pay data (Component 2) was collected only for 2017 and 2018. The EEOC collects no pay data from private employers now. (EEOC)
 - Employees can self-identify their race or ethnicity and sex; follow the EEOC instructions for those who decline. (EEOC EEO-1 instruction booklet)
 
 ## State pay data reporting
 
 - **California:** private employers with 100 or more employees, counted everywhere, and at least one employee in California, file an annual pay data report with the California Civil Rights Department by the second Wednesday of May. It shows employees by establishment, job category, pay band, race or ethnicity, and sex, with median and mean hourly rates. A separate report covers 100 or more workers hired through labor contractors. Penalties apply for failing to file. (California Government Code section 12999; California Civil Rights Department; check the count and the current deadline)
-- **Illinois:** private employers with more than 100 employees in Illinois must hold an Equal Pay Registration Certificate from the Illinois Department of Labor, renewed every two years. (Illinois Equal Pay Act of 2003, as amended; Illinois Department of Labor; check)
+- **Illinois:** private employers with 100 or more employees in Illinois (counted on December 31 of the year before the deadline) must hold an Equal Pay Registration Certificate from the Illinois Department of Labor, renewed every two years. (Illinois Equal Pay Act of 2003, as amended; Illinois Department of Labor; check)
 - Other states are adding pay data reporting. Check each state where you have employees.
 
 ## Equal pay law

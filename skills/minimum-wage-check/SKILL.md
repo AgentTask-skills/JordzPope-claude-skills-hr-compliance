@@ -7,6 +7,8 @@ description: Drafts or checks a minimum wage check for UK or US staff that tests
 
 Tests each worker's pay against the legal minimum that applies to them, after deductions and with unpaid working time counted, and shows every sum so payroll can follow it. Or checks a minimum wage check payroll has already done. It finds underpayments before a worker, the Fair Work Agency or the Department of Labor does.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "The National Living Wage went up in April. Can you check the factory still clears it?"
@@ -22,12 +24,12 @@ Wrong tool for overtime, exempt status or the 48-hour limit (use the Working Hou
 Ask once for anything missing. Defaults in brackets.
 
 1. **Essential: where your staff work**: UK (England, Scotland and Wales; say if Northern Ireland), US (federal plus the states where you have employees), or both. [no default; ask]
-2. **Essential:** anonymised pay data for one pay period, by role or employee number: pay rate, hours paid, gross pay, and every deduction or salary sacrifice. UK: each worker's age at the start of the period, and whether they're an apprentice and in which year. US: the state and city each person works in, and whether they're exempt or non-exempt. [no default; the check runs on this]
+2. **Essential:** anonymised pay data for one pay period, by role or made-up reference: pay rate, hours paid, gross pay, and every deduction or salary sacrifice. UK: each worker's age at the start of the period, and whether they're an apprentice and in which year. US: the state and city each person works in, and whether they're exempt or non-exempt. [no default; the check runs on this]
 3. The period to test. UK: one pay reference period (a week or a month). US: one workweek. [the most recent complete period]
 4. Time workers must spend at work or on work that isn't paid: changing into protective or hygiene clothing, hygiene or security checks, handovers, briefings or huddles, training, travel between sites or customers, waiting for a shift to start. [none known; listed for payroll and the site manager to confirm]
 5. Pay changes due: the UK uprating on 1 April, state increases on 1 January or mid-year, city increases, and birthdays moving a UK worker into a higher age band. [the ones in the rules file that fall in or before the period]
 
-Never ask for names, dates of birth, National Insurance or Social Security numbers, bank details or tax codes. An age in years is enough. If the user pastes names, switch to role or employee number and say so.
+Never ask for names, dates of birth, National Insurance or Social Security numbers, bank details or tax codes. An age in years is enough. If the user pastes names, switch to role or made-up reference and say so.
 
 ## Steps
 
@@ -88,7 +90,7 @@ When staff are in both countries, repeat the table and lists under a UK heading 
 ## Guardrails
 
 - The one rule for this pack: Claude drafts and checks the paperwork against the rules. A person confirms the law and makes every call about an employee. Here, Claude does the sums and flags the rows; payroll and the HR manager confirm the rates on the live source, decide on back pay and speak to the people affected.
-- Personal data: work with anonymised pay data, by role or employee number, and follow your organisation's AI policy. Pay records are personal data under UK GDPR and the Data Protection Act 2018; in the US, state privacy laws apply, such as the CCPA for California employees. Never paste passports, visas, National Insurance or Social Security numbers, medical information or bank details.
+- Personal data: work with anonymised pay data, by role or made-up reference, and follow your organisation's AI policy. Pay records are personal data under UK GDPR and the Data Protection Act 2018; in the US, state privacy laws apply, such as the CCPA for California employees. Never paste passports, visas, National Insurance or Social Security numbers, medical information or bank details.
 - Fairness: apply every rule the same way to everyone. When one row falls short, check everyone on the same rate, pattern or deduction. Age appears only as the band the minimum wage law sets; never infer or mention any other protected characteristic. Rates that clear the minimum can still breach equal pay law: the Equality Act 2010 in the UK, Title VII and the Equal Pay Act in the US.
 - Law: UK: the National Minimum Wage Act 1998 and the National Minimum Wage Regulations 2015 on legislation.gov.uk, the rates and the "Calculating the minimum wage" guidance on GOV.UK, and HMRC and Fair Work Agency guidance. US: the Fair Labor Standards Act and the Department of Labor's Wage and Hour Division, each state labor department and any city labor standards office. Check the current version of every rate and rule before you rely on it. This is a draft, never legal advice; take advice from employment counsel or a payroll specialist on anything contentious, including back pay.
 - No invented facts: rates come from the rules files or the live source; hours, pay and deductions come from the user or stay as placeholders.

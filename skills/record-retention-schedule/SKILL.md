@@ -7,6 +7,8 @@ description: Drafts or checks an HR record retention schedule for staff in the U
 
 Produces the schedule that tells everyone what to keep, for how long, where, and when and how to delete it: one row per type of employee record, with the legal minimum and its source beside the period you choose. Or checks a schedule you already have. It swaps "keep everything just in case" for periods you can defend to a regulator, an inspector or a tribunal.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "How long do we have to keep personnel files after someone leaves?"

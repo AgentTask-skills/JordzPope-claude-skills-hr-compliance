@@ -7,6 +7,8 @@ description: Drafts or checks a plain-language privacy notice for staff that say
 
 Produces the notice that tells staff, in plain words, what information the organisation holds about them, why, who sees it, how long it's kept and what they can do about it, plus the extra notices some US states require for monitoring and biometrics. Or checks a notice someone has already written. It turns a data map and a retention schedule into something a production operative or a sales rep can read in five minutes.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "We need a privacy notice for staff. Ours dates from 2018."

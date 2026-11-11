@@ -35,7 +35,7 @@ Federal OSHA standards; state plans may add more. Source: OSHA (training duties 
 - **Personal protective equipment:** training before use, and retraining when things change or an employee's use shows they need it. Check: OSHA (29 CFR 1910.132(f)).
 - **First aid and bloodborne pathogens:** an adequately trained person where there's no clinic nearby; designated first aid responders get bloodborne pathogens training at assignment and every year. Check: OSHA (29 CFR 1910.151 and 1910.1030).
 - **Temporary workers:** the host employer and the staffing agency share responsibility, and the host usually gives site-specific training. Check: OSHA.
-- **State plans:** California runs its own plan for private employers (Cal/OSHA). The Ohio, Illinois and New York plans cover public employees only, so federal OSHA covers private employers there. Check: OSHA.
+- **State plans:** California runs its own plan for private employers (Cal/OSHA). The Illinois and New York plans cover public employees only, and Ohio has no OSHA-approved state plan, so federal OSHA covers private employers in all three. Source: OSHA, State Plans (osha.gov/stateplans).
 
 ## Other state and federal training
 

@@ -30,7 +30,7 @@ Federal rules first, then the states this file covers: California, Georgia, Illi
 ## Federal: equal opportunity
 
 - **Title VII, the ADA, GINA and the Pregnant Workers Fairness Act (15 or more employees); ADEA (20 or more):** no discrimination, harassment or retaliation; reasonable accommodation for disability and for known pregnancy-related limitations. Source: EEOC.
-- **EEO-1 Component 1:** an annual report at 100 or more employees (50 for some federal contractors). Source: EEOC.
+- **EEO-1 Component 1:** an annual report at 100 or more employees. The lower 50-employee threshold for federal contractors came from Executive Order 11246, revoked in January 2025 (check OFCCP). The EEOC proposed rescinding the EEO-1 in July 2026; that isn't final, and the 2025 collection hadn't opened by November 2026, so treat the duty as live until a final rule (check). Source: EEOC (eeoc.gov, EEO data collections page); Executive Order 14173.
 - **Personnel records:** keep one year (from termination for involuntary terminations), longer once a charge is filed. Source: EEOC.
 
 ## Federal: safety, labor relations, layoffs and notices

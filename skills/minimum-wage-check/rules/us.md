@@ -24,10 +24,10 @@ Federal law sets the floor. States, and some cities and counties, set higher rat
 | California | $16.90 from January 1, 2026; many cities and counties set higher local rates, and some industries (fast food, health care) have their own | California Department of Industrial Relations; check the city |
 | New York | $17.00 in New York City, Long Island and Westchester; $16.00 in the rest of the state (check) | New York State Department of Labor |
 | Illinois | $15.00 since January 1, 2025 | Illinois Department of Labor |
-| Chicago | higher than Illinois, adjusted each July 1: $16.60 from July 1, 2025; [check the current Chicago rate] | City of Chicago Office of Labor Standards |
+| Chicago | higher than Illinois, adjusted each July 1: $17.05 from July 1, 2026 (up from $16.60), for employers with 4 or more employees; [check the rate for the dates you test] | City of Chicago Office of Labor Standards, July 1, 2026 minimum wage notice |
 | Texas | $7.25, the federal rate; cities can't set their own | Texas Workforce Commission |
 | Georgia | $7.25 under the FLSA for most employers; the state's own $5.15 rate covers only employers outside the FLSA; cities can't set their own (check) | Georgia Department of Labor |
-| Ohio | set each January 1 by inflation, for employers above a gross receipts threshold; [check the current Ohio rate] | Ohio Department of Commerce |
+| Ohio | set each January 1 by inflation: $11.00 from January 1, 2026, for employers with annual gross receipts over $405,000 (check); [check the rate for the year you test] | Ohio Department of Commerce |
 | Any other state | [check the current state rate] | the state labor department |
 
 ## Hours worked

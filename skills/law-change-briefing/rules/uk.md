@@ -24,27 +24,28 @@ Covers England, Scotland and Wales. Most employment law is devolved in Northern 
 | Proposed | Bill, consultation or roadmap | would; proposed |
 | Announced only | Press release or speech | announced; no detail yet |
 
-## Employment Rights Act 2025 timetable (revised by the government in February 2026; check GOV.UK)
+## Employment Rights Act 2025 timetable (the government has revised it more than once in 2026; check GOV.UK and Acas)
 
 | From | Change | Status at November 2026 |
 | --- | --- | --- |
-| 6 April 2026 | SSP from the first day of sickness with no lower earnings limit; rate [check the current SSP rate on GOV.UK]. Paternity leave and unpaid parental leave from day one | In force |
-| 7 April 2026 | Fair Work Agency starts, enforcing minimum wage, holiday pay, SSP and record-keeping | In force |
-| October 2026 | Duty to take all reasonable steps to prevent sexual harassment, including by third parties; employment tribunal time limits rise to six months | In force (check the commencement date) |
-| January 2027 | Unfair dismissal qualifying period falls from two years to six months | Scheduled (check the commencement regulations) |
-| 2027, dates not set | Guaranteed hours for zero-hours and low-hours workers; flexible working changes; mandatory equality action plans for employers with 250 or more employees | Expected; dates still moving |
+| 6 April 2026 | SSP from the first day of sickness with no lower earnings limit; rate [check the current SSP rate on GOV.UK]. Paternity leave and unpaid parental leave from day one. Holiday and holiday pay records kept for six years. Maximum protective award for failing to consult on collective redundancies doubled to 180 days | In force |
+| 7 April 2026 | Fair Work Agency set up. HMRC still enforces the minimum wage on its behalf until the full transfer planned for April 2027; holiday pay enforcement expected in 2027 (Fair Work Agency delivery plan 2026 to 2027) | In force (set up); later powers expected |
+| 1 October 2026 | Employment tribunal time limits rise to six months, where the act complained of is on or after that date (SI 2026/954) | In force |
+| 30 October 2026 | Duty to take all reasonable steps to prevent sexual harassment; liability for harassment by third parties (SI 2026/1065) | In force |
+| 1 January 2027 | Unfair dismissal qualifying period falls from two years to six months, and the compensatory award cap goes, where the effective date of termination is on or after that date (SI 2026/559) | Made, with a start date |
+| 2027 | Duty to tell workers of their right to join a union (Acas: 1 January 2027); fire and rehire restrictions (Acas: March 2027); bereavement leave changes (Acas: April 2027); mandatory equality action plans for employers with 250 or more employees (Acas: April 2027 for private and voluntary sector employers); flexible working changes (Acas: October 2027); guaranteed hours for zero-hours and low-hours workers (no date set) | Expected; not yet law; dates still moving |
 
 ## Notes on the unfair dismissal change
 
 - Today most unfair dismissal claims need two years' continuous service. Automatically unfair reasons, such as whistleblowing, pregnancy or asserting a statutory right, need none (check). Source: GOV.UK, Acas.
-- From January 2027 the period would be six months, so employees with between six months' and two years' service gain the right to claim. Employees in their first six months still need an automatically unfair reason. Check how the change treats people already employed when it starts. Source: GOV.UK; legislation.gov.uk.
+- The commencement regulations are made (SI 2026/559): the period is six months where the effective date of termination is on or after 1 January 2027, even if notice was given before then, so employees with between six months' and two years' service gain the right to claim. Employees in their first six months still need an automatically unfair reason. The cap on the compensatory award is removed on the same terms. Source: legislation.gov.uk; Acas.
 
 ## Other recent changes
 
 - National Living Wage from 1 April 2026: £12.71 (21 and over), £10.85 (18 to 20), £8.00 (16 to 17 and apprentices). Source: GOV.UK.
 - Holiday: irregular-hours and part-year workers accrue at 12.07% of hours worked for leave years starting on or after 1 April 2024; rolled-up holiday pay allowed for them only. Source: GOV.UK.
 - Right to work: civil penalty up to £45,000 per worker for a first breach and £60,000 for a repeat, since 13 February 2024. Source: Home Office.
-- Sexual harassment: a duty to take reasonable steps since 26 October 2024 (check), raised to all reasonable steps from October 2026. Source: EHRC.
+- Sexual harassment: a duty to take reasonable steps since 26 October 2024 (check), raised to all reasonable steps from 30 October 2026 (SI 2026/1065). Source: EHRC; legislation.gov.uk.
 - Gender pay gap reporting continues at 250 or more employees; equality action plans would sit alongside it. Source: GOV.UK.
 - Written statement of particulars: from day one for employees and workers. Source: GOV.UK.
 - Data (Use and Access) Act 2025: changes to data protection law starting in stages (check). Source: ICO.

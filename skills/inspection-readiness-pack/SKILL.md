@@ -7,6 +7,8 @@ description: Drafts or checks an inspection readiness pack for employment and wo
 
 Produces the pack a site needs when an inspector or agency calls: who leads and who speaks on every shift, what reception says, what to hand over and by when, and what happens on the day and after. Or checks a plan someone has already written. Prepared in advance, it turns a stressful morning into a set of steps people already know.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "We've just had a Notice of Inspection from ICE. What do we do in the next three days?"

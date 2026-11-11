@@ -7,6 +7,8 @@ description: Drafts or checks a pay gap review from aggregate pay figures for UK
 
 Works out or checks pay gap figures from aggregate data, sets out the reporting duties that apply and their deadlines, and drafts the actions, without showing any one person's pay. Or checks a draft report someone has already written. The figures and the duties are right before they reach the board or a government portal.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "Can you check our gender pay gap figures before we upload them?"
@@ -28,7 +30,7 @@ Ask once for anything missing. Defaults in brackets.
 5. The reporting year. [UK: snapshot date 5 April 2026 (private and voluntary sector); US: the current EEO-1 and state reporting cycle]
 6. Actions already agreed, with owners. [none]
 
-Work only with aggregate figures. Never ask for names, employee numbers, individual salaries, or any person's sex, ethnicity, disability or other characteristic. If the user pastes pay for individual people, don't repeat it or work from it: ask payroll for the grouped figures instead and say why.
+Work only with aggregate figures. Never ask for names, made-up references, individual salaries, or any person's sex, ethnicity, disability or other characteristic. If the user pastes pay for individual people, don't repeat it or work from it: ask payroll for the grouped figures instead and say why.
 
 ## Steps
 
@@ -37,7 +39,7 @@ Work only with aggregate figures. Never ask for names, employee numbers, individ
 3. Read `rules/uk.md` for UK staff and `rules/us.md` for US staff. If staff are in both countries, read both and produce separate UK and US sections. Write each section in that country's spelling and terms (UK: organisation, holiday, National Insurance number, gender pay gap; US: organization, PTO or vacation, Social Security number, pay equity).
 4. Set out which duties apply, each with its count, deadline, where it's filed and its source.
    - UK: gender pay gap reporting applies at 250 or more relevant employees on the snapshot date. Agency workers count for their agency, never the hirer. Note the equality action plan expected from 2027, and say that Northern Ireland differs.
-   - US: EEO-1 Component 1 at 100 employees; state pay data reports by each state's own test (California counts employees everywhere, with at least one in California); Illinois' equal pay registration; and that federal law asks private employers for no pay gap figure.
+   - US: EEO-1 Component 1 at 100 employees, while it stands (the EEOC proposed rescinding it in July 2026; check eeoc.gov); state pay data reports by each state's own test (California counts employees everywhere, with at least one in California); Illinois' equal pay registration; and that federal law asks private employers for no pay gap figure.
 5. Check the inputs add up: group sizes match the headcount, quartile counts match the full-pay relevant employees, and the pay definitions match the rules file (UK: hourly pay from full-pay relevant employees; bonus measures from all relevant employees).
 6. Calculate or recalculate every figure, showing the sum. UK gaps use men's pay as the denominator: (men's figure − women's figure) ÷ men's figure × 100, to one decimal place, for the mean and median hourly pay and the mean and median bonus pay. Add the proportion of men and of women receiving a bonus, and the proportion of men and of women in each quartile. A negative gap means women's figure is higher; report it as negative. For US summaries, state each ratio as women's figure ÷ men's figure and the gap as 100% minus that.
 7. Suppress small groups. Any breakdown (team, site, grade, state) with fewer men or fewer women than the minimum in input 4 is replaced by "fewer than [minimum]; folded into [larger group]". Then check that no two published figures can be subtracted to reveal a suppressed group or one person's pay.
@@ -93,7 +95,7 @@ Leave out the figures for a country with no staff. Two pages at most.
 - No group with fewer men or fewer women than the minimum group size appears, and no combination of published figures reveals a suppressed group or one person's pay.
 - Every action has an owner role, a date and a measure.
 - US: any analysis below the aggregate is marked to be commissioned through employment counsel before it's run or shared, and its circulation is limited.
-- No names, employee numbers or individual salaries appear.
+- No names, made-up references or individual salaries appear.
 
 ## Guardrails
 

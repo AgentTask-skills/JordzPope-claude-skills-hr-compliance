@@ -7,6 +7,8 @@ description: Drafts or checks an HR compliance audit report for leadership, for 
 
 Turns HR audit notes into the report leadership reads: what was tested and how, each finding with its evidence, the rule it breaks and a risk rating, who fixes it and by when, and what's working. Or checks a report someone has already drafted. It gives leaders a short list of decisions to make, backed by evidence they can trust.
 
+**Data rule, before anything else:** never put real employees' names or identifying data into the chat: no names, employee or payroll numbers, National Insurance or Social Security numbers, passport, visa or share code details, tax references, dates of birth, home addresses, contact or bank details, and no health information. Replace people with made-up labels (A, B, C) and work from roles, counts, dates and document titles. If any of this appears in what the user shares, don't repeat it or work from it: say so plainly, ask them to remove it (start a new chat if their tool can't delete it), and carry on with labels.
+
 ## When to use
 
 - "Here are my notes from the right to work and pay audit. Write them up for the leadership team."
@@ -22,14 +24,14 @@ Wrong tool for doing the audit itself (use Work Eligibility Audit, Minimum Wage 
 Ask once for anything missing. Defaults in brackets.
 
 1. **Essential: where your staff work**: UK (England, Scotland and Wales; say if Northern Ireland), US (federal plus the states where you have employees), or both. [no default; ask]
-2. **Essential:** the audit results: what was tested, the sample, what was found, and the evidence for each (counts, record references by employee number, system reports). [no default; paste notes, a spreadsheet or a checklist]
+2. **Essential:** the audit results: what was tested, the sample, what was found, and the evidence for each (counts, record references by made-up reference, system reports). [no default; paste notes, a spreadsheet or a checklist]
 3. Scope and method: areas, sites, the period covered, sample sizes and how they were chosen, who audited and when. [placeholders]
 4. Audience and length. [the leadership team; a half-page summary, the findings table and an appendix]
 5. Risk scale. [High, Medium and Low, from likelihood and impact, defined in the report]
 6. Owners, dates and statuses already agreed. [none; Claude proposes owners by role and dates, marked proposed]
 7. Open actions from the last audit. [none]
 
-Never ask for employee names. Samples use employee numbers or letters, and findings describe processes and records.
+Never ask for employee names. Samples use made-up references or letters, and findings describe processes and records.
 
 ## Steps
 
@@ -37,11 +39,11 @@ Never ask for employee names. Samples use employee numbers or letters, and findi
 2. Ask for missing essentials once, in one message, five questions at most, with the defaults shown. If the user says "just draft it", use the defaults and list them as assumptions.
 3. Read `rules/uk.md` for UK staff and `rules/us.md` for US staff. If staff work in both, read both and produce separate UK and US sections. Write each section in that country's spelling and terms (UK: organisation, holiday, National Insurance number; US: organization, PTO or vacation, Social Security number).
 4. Turn the notes into findings. One finding is one gap between what a rule or policy requires and what the evidence shows. Write each with the four parts internal auditors use: criteria (the rule or policy, with its source from the rules file), condition (what you found, as a count from the sample: "3 of 30 files"), cause (the process gap, where known) and effect (the exposure the rules file points to: a penalty, back pay, a claim, harm to people). Merge notes that describe the same gap; split a note that breaks two different rules.
-5. Test the evidence. A finding needs a sample count and a reference to the records or report it came from (employee numbers, report name, date run). A note with no evidence ("we think", "to follow", "not checked yet") goes under Areas to test further, with the test that would settle it, and stays out of the findings and the counts.
+5. Test the evidence. A finding needs a sample count and a reference to the records or report it came from (made-up references, report name, date run). A note with no evidence ("we think", "to follow", "not checked yet") goes under Areas to test further, with the test that would settle it, and stays out of the findings and the counts.
 6. Check that the cited rule is the one actually broken. Where federal and state rules differ, or a UK rule has a stricter version, test against the stricter one that applies to those staff and cite it.
 7. Define the risk scale in the report, then rate each finding against it with a one-line reason. Impact comes from the rules file: penalties per worker or per form, back pay, the number of people affected, harm to health or safety, claim exposure. Likelihood comes from the sample: how many failed, how visible the gap is to an inspector, and whether it's still happening. Use these anchors: a breach that carries a penalty per worker or per form, pays anyone below a legal minimum, or puts health and safety at risk is High; a legal requirement met late, or a record gap with limited reach, is Medium; a policy or good-practice gap with no legal breach is Low. A rating that departs from the anchors needs a stated reason.
 8. Write the action for each finding: the fix to the process, plus any put-right for the people affected (back pay, a fresh check, a corrected form) done the lawful way the rules file describes. Give each an owner by role, a due date and a status: open, in progress, or closed with the evidence and date. Where the user hasn't given an owner or date, propose one and mark it "(proposed)": High within 30 days, Medium within 90 days, Low within 180 days, unless the user's own policy differs.
-9. Write about processes. Findings name roles, records and systems, and people in samples appear as employee numbers or letters. Rewrite any line that names, blames or recommends action about an individual as a process gap, and tell the user it has been taken out; conduct questions go to the person's manager and HR, outside this report.
+9. Write about processes. Findings name roles, records and systems, and people in samples appear as made-up references or letters. Rewrite any line that names, blames or recommends action about an individual as a process gap, and tell the user it has been taken out; conduct questions go to the person's manager and HR, outside this report.
 10. List what's working: each control tested that passed, with its sample count, so leadership sees the whole picture.
 11. Give the status of each open action from the last audit.
 12. Write the summary for leadership last, half a page at most: the overall position in two sentences, the count of findings by rating (matching the table), the top risks in plain words with the exposure from the rules file, and the decisions or resources needed from leadership.
@@ -103,14 +105,14 @@ Two pages plus the findings table. With staff in both countries, give separate U
 - Every finding names the rule or policy it breaks, with its source, and the rule cited is the strictest one that applies to those staff.
 - Every risk rating fits the scale defined in the report and has a one-line reason; no breach that carries a per-worker or per-form penalty, or pays anyone below a legal minimum, is rated Low.
 - Every finding has an owner by role, a due date and a status; proposed owners and dates are marked "(proposed)" and listed under Check before you use it.
-- No individual is named, blamed or singled out for action: findings describe processes and records, and people in samples appear only as employee numbers or letters.
+- No individual is named, blamed or singled out for action: findings describe processes and records, and people in samples appear only as made-up references or letters.
 - The report shows what's working with sample counts, and the summary's counts match the findings table.
 - UK and US findings sit in separate sections, each in its own spelling and terms.
 
 ## Guardrails
 
 - The one rule for this pack: Claude drafts and checks the paperwork against the rules. A person confirms the law and makes every call about an employee. Claude structures the findings, cites the rules and proposes ratings, owners and dates; the auditor confirms each finding and its evidence, the accountable leader agrees the ratings and owners, and any question about one person's conduct goes to their manager and HR.
-- Personal data: keep personal data out of a report that goes to leadership. Use employee numbers in the evidence and keep the evidence file with HR. Under UK GDPR and the Data Protection Act 2018, and US state privacy laws such as the CCPA for California employees, share only what the reader needs. Never paste passports, visas, National Insurance or Social Security numbers, medical information or bank details into Claude, and follow your organisation's AI policy.
+- Personal data: keep personal data out of a report that goes to leadership. Use made-up references in the evidence and keep the evidence file with HR. Under UK GDPR and the Data Protection Act 2018, and US state privacy laws such as the CCPA for California employees, share only what the reader needs. Never paste passports, visas, National Insurance or Social Security numbers, medical information or bank details into Claude, and follow your organisation's AI policy.
 - Fairness: use the same tests and the same sampling method for every site, shift and group. Fixes apply to everyone in scope: re-check all files in a failed group, never only the people who seem foreign or who complained. UK: Equality Act 2010. US: Title VII, and the anti-discrimination rule for I-9s in the Immigration and Nationality Act.
 - Law: UK sources are the Home Office, HMRC and the Fair Work Agency, GOV.UK, legislation.gov.uk, Acas, HSE, the ICO and the EHRC; US sources are USCIS and ICE, the DOL, the EEOC, OSHA, the IRS, the NLRB and the labor department of each state where you have staff. Check the current version of each. This is a draft report, never legal advice. Take advice from employment counsel on anything contentious, such as whether to self-report or how to put right a past breach, and at once if an inspection or claim is live.
 - No invented facts: findings, counts, evidence, owners and dates come from the user or stay as placeholders. Claude never fills a gap in the evidence.

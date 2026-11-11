@@ -16,7 +16,7 @@ Federal dates first, then the states this file covers: California, Georgia, Illi
 | March 2 (check) | Furnish Form 1095-C to full-time employees (applicable large employers) | IRS |
 | March 31 | File Forms 1094-C and 1095-C electronically (check) | IRS |
 | April 30, July 31, October 31 | Form 941 for the quarter just ended | IRS |
-| Set by the EEOC each year | EEO-1 Component 1: the EEOC opens the collection and sets the deadline each year, often in spring (check eeoc.gov) | EEOC |
+| Set by the EEOC each year | EEO-1 Component 1: the EEOC opens the collection and sets the deadline each year, often in spring. The 2025 collection hadn't opened by November 2026, and the EEOC proposed rescinding the EEO-1 in July 2026 (not final). Check eeoc.gov before planning the date | EEOC |
 | July 31 | Form 5500 for calendar-year benefit plans (last day of the seventh month after the plan year ends); Form 5558 gives a two-and-a-half-month extension (check) | DOL Employee Benefits Security Administration |
 | September 30 | VETS-4212 report for federal contractors with a qualifying contract (check) | DOL Veterans' Employment and Training Service |
 | Before October 15 | Medicare Part D creditable coverage notice to Medicare-eligible plan members (check) | Centers for Medicare and Medicaid Services |

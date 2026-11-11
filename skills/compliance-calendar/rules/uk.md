@@ -29,7 +29,7 @@ Covers England, Scotland and Wales; Northern Ireland differs on several items, s
 - **Employers' liability insurance:** renew before it lapses and display the new certificate. Source: HSE.
 - **Night worker health assessments:** before night work starts and at regular intervals, often yearly (check). Source: GOV.UK, HSE.
 - **Health and safety risk assessments and policy:** review regularly and after significant change. Source: HSE.
-- **Sexual harassment risk assessment and policy:** review regularly; the duty to take all reasonable steps, including against harassment by third parties, applies from October 2026. Source: EHRC guidance.
+- **Sexual harassment risk assessment and policy:** review regularly; the duty to take all reasonable steps, including against harassment by third parties, applies from 30 October 2026 (SI 2026/1065). Source: EHRC guidance; legislation.gov.uk.
 
 ## Event-driven deadlines
 
@@ -38,15 +38,17 @@ Covers England, Scotland and Wales; Northern Ireland differs on several items, s
 - Collective redundancy: consultation at least 30 days before the first dismissal for 20 to 99 redundancies at one establishment, 45 days for 100 or more; HR1 to the Insolvency Service by the same dates (check). Source: GOV.UK.
 - RIDDOR: report deaths and specified injuries without delay; over-seven-day injuries within 15 days (check). Source: HSE.
 
-## Employment Rights Act 2025 (the government revised the timetable in February 2026; check GOV.UK)
+## Employment Rights Act 2025 (the government has revised the timetable more than once in 2026; check GOV.UK and Acas)
 
 | Date | Status at November 2026 | Change |
 | --- | --- | --- |
 | 6 April 2026 | In force | SSP from day one with no lower earnings limit; paternity leave and unpaid parental leave from day one |
-| 7 April 2026 | In force | Fair Work Agency starts, enforcing minimum wage, holiday pay, SSP and record-keeping |
-| October 2026 | In force (check the date) | Duty to take all reasonable steps to prevent sexual harassment; tribunal claim time limits rise to six months |
-| January 2027 | Scheduled (check the commencement date) | Unfair dismissal qualifying period falls from two years to six months |
-| 2027, dates not set | Expected | Guaranteed hours; flexible working changes; mandatory equality action plans for employers with 250 or more employees. Watch list only |
+| 6 April 2026 | In force | Holiday and holiday pay records kept for six years; maximum protective award for failing to consult on collective redundancies doubled to 180 days |
+| 7 April 2026 | In force | Fair Work Agency set up. HMRC still enforces the minimum wage on its behalf until the full transfer planned for April 2027; holiday pay enforcement expected in 2027 (Fair Work Agency delivery plan 2026 to 2027) |
+| 1 October 2026 | In force | Tribunal claim time limits rise to six months, where the act complained of is on or after that date (SI 2026/954) |
+| 30 October 2026 | In force | Duty to take all reasonable steps to prevent sexual harassment; liability for harassment by third parties (SI 2026/1065) |
+| 1 January 2027 | Made, with a start date | Unfair dismissal qualifying period falls from two years to six months, and the compensatory award cap goes, where the effective date of termination is on or after that date (SI 2026/559) |
+| 2027 | Expected, not yet law | Duty to tell workers of their right to join a union (Acas: 1 January 2027); fire and rehire restrictions (Acas: March 2027); bereavement leave changes (Acas: April 2027); mandatory equality action plans for employers with 250 or more employees (Acas: April 2027 for private and voluntary sector employers); flexible working changes (Acas: October 2027); guaranteed hours (no date set). Watch list only; check Acas and GOV.UK |
 
 ## Watch list items from HMRC
 

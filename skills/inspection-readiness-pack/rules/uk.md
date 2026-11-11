@@ -20,12 +20,12 @@ England, Scotland and Wales. Northern Ireland has its own health and safety body
 - Employing someone you know or have reasonable cause to believe has no right to work is a criminal offence (Immigration, Asylum and Nationality Act 2006, section 21, as amended). Check.
 - The Home Office can issue an illegal working closure notice for up to 48 hours and seek a compliance order (Immigration Act 2016). Check.
 - Agency workers: the agency, as their employer, does the right to work check. Ask your agencies for evidence that they do. Source: Home Office code. Check.
-- Labour providers supplying workers to food processing and packaging need a Gangmasters and Labour Abuse Authority (GLAA) licence; using an unlicensed provider is an offence (Gangmasters (Licensing) Act 2004). The GLAA's work is moving into the Fair Work Agency. Source: GOV.UK. Check.
+- Labour providers supplying workers to food processing and packaging need a Gangmasters and Labour Abuse Authority (GLAA) licence; using an unlicensed provider is an offence (Gangmasters (Licensing) Act 2004). The GLAA's functions moved into the Fair Work Agency when it was set up in April 2026. Source: GOV.UK. Check.
 - Code on avoiding discrimination: check everyone the same way. Selecting workers for checks by nationality or appearance is unlawful. Source: Home Office code of practice on avoiding unlawful discrimination. Check.
 
 ## Fair Work Agency and HMRC: minimum wage, holiday pay, SSP
 
-- From 7 April 2026 the Fair Work Agency (FWA) enforces the national minimum wage, holiday pay, statutory sick pay and the related record-keeping. Source: GOV.UK; Employment Rights Act 2025. Check how far its powers have started.
+- The Fair Work Agency (FWA) was set up on 7 April 2026. HMRC officers enforce the national minimum wage on its behalf until the full transfer planned for April 2027, so minimum wage letters and visits may still come from HMRC. FWA enforcement of holiday pay is expected to begin in 2027. Source: GOV.UK, Fair Work Agency enforcement statement and delivery plan 2026 to 2027. Check how far its powers have started, including for SSP and the holiday records duty.
 - National Living Wage from 1 April 2026: £12.71 (21 and over); £10.85 (18 to 20); £8.00 (16 to 17 and apprentices). Source: GOV.UK.
 - Officers usually write first but can visit without notice. They can require records and information, enter premises and interview workers. Source: GOV.UK. Check.
 - Minimum wage: a notice of underpayment requires arrears to be paid to workers, plus a penalty of 200% of the arrears (halved if paid within 14 days), up to £20,000 per worker, and employers can be named publicly. Source: GOV.UK. Check.
@@ -44,5 +44,5 @@ England, Scotland and Wales. Northern Ireland has its own health and safety body
 ## Other bodies
 
 - ICO: may contact you about a data protection complaint, such as a late subject access response. Source: ICO.
-- EHRC: can investigate and enforce the Equality Act 2010, including the duty to take reasonable steps to prevent sexual harassment, which the Employment Rights Act 2025 strengthens to "all reasonable steps" from October 2026. Source: EHRC; GOV.UK. Check.
-- Employment tribunal claims start with Acas early conciliation. Time limits for most claims extend to six months from October 2026. Source: Acas; GOV.UK. Check.
+- EHRC: can investigate and enforce the Equality Act 2010, including the duty to take reasonable steps to prevent sexual harassment, which the Employment Rights Act 2025 strengthens to "all reasonable steps" from 30 October 2026 (SI 2026/1065). Source: EHRC; GOV.UK. Check.
+- Employment tribunal claims start with Acas early conciliation. Time limits for most claims are six months where the act complained of is on or after 1 October 2026 (SI 2026/954). Source: Acas; GOV.UK. Check.

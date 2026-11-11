@@ -23,7 +23,7 @@ Federal thresholds first, then the states this file covers: California, Georgia,
 | 15 | Title VII, ADA, GINA, Pregnant Workers Fairness Act | EEOC |
 | 20 | ADEA; COBRA (check) | EEOC; DOL EBSA |
 | 50 | FMLA; ACA employer mandate (full-time plus equivalents); written affirmative action programs under Section 503 and VEVRAA for federal contractors with a qualifying contract (check) | DOL; IRS; DOL OFCCP |
-| 100 | EEO-1 Component 1 report (50 for federal contractors with a qualifying contract); WARN notice duty | EEOC; DOL ETA |
+| 100 | EEO-1 Component 1 report (the old 50-employee threshold for federal contractors rested on Executive Order 11246, revoked in January 2025; the EEOC proposed rescinding the EEO-1 itself in July 2026, not yet final: check eeoc.gov); WARN notice duty | EEOC; Executive Order 14173; DOL ETA |
 | 20 to 249 at one establishment in a designated industry, or 250 at any establishment that keeps records | Submit OSHA Form 300A data electronically each year by March 2 (check) | OSHA |
 | 100 at one establishment in a designated high-hazard industry | Submit OSHA Forms 300 and 301 electronically as well (check) | OSHA |
 
@@ -43,7 +43,7 @@ Federal thresholds first, then the states this file covers: California, Georgia,
 | Chicago | 1 employee | Paid Leave and Paid Sick and Safe Leave Ordinance; city harassment policy and training rules (check) | Chicago Office of Labor Standards; Chicago Commission on Human Relations |
 | New York | 1 employee | New York State Human Rights Law; written harassment policy and annual interactive training for every employee (check) | New York State Department of Labor; New York State Division of Human Rights |
 | New York | 4 employees | Pay range in job postings (check) | New York State Department of Labor |
-| New York | 5 and 100 employees | Paid sick leave: 40 hours paid at 5 to 99 employees, 56 hours at 100 or more (check how employees outside New York count) | New York State Department of Labor |
+| New York | 1, 5 and 100 employees | Paid sick leave: 40 hours at 1 to 4 employees (unpaid, or paid if net income is over $1 million), 40 hours paid at 5 to 99, 56 hours paid at 100 or more (check how employees outside New York count) | New York Labor Law section 196-b; New York State Department of Labor |
 | New York | 50 employees in New York | New York WARN: 90 days' notice (check) | New York State Department of Labor |
 | New York City | 15 employees | City harassment training each year (check) | NYC Commission on Human Rights |
 | Ohio | 4 employees | Ohio Civil Rights Act (check) | Ohio Civil Rights Commission |
